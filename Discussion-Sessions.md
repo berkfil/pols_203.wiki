@@ -1,1 +1,13 @@
-DS
+### 1st Discussion Session - 03.11.2020
+
+We started with the logistics of the course and the basics of R. Given by Alp Ecevit.
+
+*  [RMarkdown File](https://github.com/berkfil/pols_203/blob/master/RMarkdown/POLS_203_DS_1.Rmd)
+
+### 2nd Discussion Session - 11.11.2020
+
+The basics of matrices and functions were examined. Given by Berk Filcan.
+
+*  [Jupyter Notebook - Blank](https://github.com/berkfil/pols_203/blob/master/Notebooks/DS_2_empty.ipynb)
+*  [Jupyter Notebook - Complete](https://github.com/berkfil/pols_203/blob/master/Notebooks/DS_2_notebook_complete_11.11.2020.ipynb)
+***
