@@ -2,14 +2,38 @@
 
 # 📑 Index
 
-## Discussion Sessions
+## Discussion Sessions 💬 
 
 ### 1st Discussion Session - 03.11.2020
 
+We started with the logistics of the course and the basics of R. Given by Alp Ecevit.
+
 *  [RMarkdown File](https://github.com/berkfil/pols_203/blob/master/RMarkdown/POLS_203_DS_1.Rmd)
 
-### 2nd Discussion Session
+### 2nd Discussion Session - 11.11.2020
+
+The basics of matrices and functions were examined. Given by Berk Filcan.
+
+*  [Jupyter Notebook - Blank](https://github.com/berkfil/pols_203/blob/master/Notebooks/DS_2_empty.ipynb)
+*  [Jupyter Notebook - Complete](https://github.com/berkfil/pols_203/blob/master/Notebooks/DS_2_notebook_complete_11.11.2020.ipynb)
+***
+## Exercises 📝 
+
+Exercises on studied topics will be added.
 
 ***
-## Exercises
+## Data 🔢 
 
+Required data files will be added.
+***
+## Extras ➕ 
+
+Here, you can find useful resources for your R adventure.
+
+### Cheatsheets
+
+These cheatsheets are obtained from RStudio's web page: [RStudio CheatSheets](https://rstudio.com/resources/cheatsheets/)
+
+* [Base R](https://github.com/berkfil/pols_203/blob/master/extras/cheatsheets/base-r.pdf): Useful basic functions in R
+* [Rmarkdown](https://github.com/berkfil/pols_203/blob/master/extras/cheatsheets/rmarkdown-cheatsheet-2.0.pdf): Useful information on RMarkdown format
+* [ggplot2](https://github.com/berkfil/pols_203/blob/master/extras/cheatsheets/ggplot2-cheatsheet.pdf): ggplot2 is a widely used data visualization package. We will learn about it.
