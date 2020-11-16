@@ -10,4 +10,11 @@ The basics of matrices and functions were examined. Given by Berk Filcan.
 
 *  [Jupyter Notebook - Blank](https://github.com/berkfil/pols_203/blob/master/Notebooks/DS_2_empty.ipynb)
 *  [Jupyter Notebook - Complete](https://github.com/berkfil/pols_203/blob/master/Notebooks/DS_2_notebook_complete_11.11.2020.ipynb)
+
+### 3rd Discussion Session - 12.11.2020
+
+Functions continued and an introduction to data frames was presented. Also, a statistics recap took place. Given by Alp Ecevit.
+* [RMarkdown File](https://github.com/berkfil/pols_203/blob/master/RMarkdown/POLS_203_DS_3.Rmd)
+* [Statistics Recap-PDF](https://github.com/berkfil/pols_203/blob/master/Statistics/POLS_203_DS_3_Stats_Recap.pdf)
+***
 ***
