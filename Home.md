@@ -22,6 +22,12 @@ The basics of matrices and functions were examined. Given by Berk Filcan.
 Functions continued and an introduction to data frames was presented. Also, a statistics recap took place. Given by Alp Ecevit.
 * [RMarkdown File](https://github.com/berkfil/pols_203/blob/master/RMarkdown/POLS_203_DS_3.Rmd)
 * [Statistics Recap-PDF](https://github.com/berkfil/pols_203/blob/master/Statistics/POLS_203_DS_3_Stats_Recap.pdf)
+
+### 4th Discussion Session - 19.11.2020
+
+Probabilities, discrete and continuous random variables, normal distribution, Z-scores, central limit theorem. Given by Berk Filcan
+* [Jupyter Notebook](https://github.com/berkfil/pols_203/blob/master/Notebooks/DS_4_notebook.ipynb)
+
 ***
 ## Exercises 📝 
 
