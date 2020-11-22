@@ -1,6 +1,6 @@
 
 
-# 📑 Index
+# [📑 Index](https://github.com/berkfil/pols_203/wiki)
 
 ## [Discussion Sessions 💬](https://github.com/berkfil/pols_203/wiki/Discussion-Sessions-%F0%9F%92%AC)
 
