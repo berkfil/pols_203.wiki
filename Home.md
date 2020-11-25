@@ -35,7 +35,7 @@ A refresher session before the midterm.
 * [RMarkdown - Blank](https://github.com/berkfil/pols_203/blob/master/RMarkdown/POLS_203_DS_5_Blank.Rmd)
 
 ***
-## Exercises 📝 
+## [Exercises 📝](https://github.com/berkfil/pols_203/wiki/Exercises) 
 
 Exercises on studied topics will be added.
 
@@ -45,7 +45,7 @@ Exercises on studied topics will be added.
 * [Minimum Wage Data - CSV](https://github.com/berkfil/pols_203/blob/master/Data/minwage.csv)
 
 ***
-## Extras ➕ 
+## [Extras ➕](https://github.com/berkfil/pols_203/wiki/Extras) 
 
 Here, you can find useful resources for your R adventure or answers to your technical problems.
 
