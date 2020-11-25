@@ -22,5 +22,11 @@ Functions continued and an introduction to data frames was presented. Also, a st
 Probabilities, discrete and continuous random variables, normal distribution, Z-scores, central limit theorem. Given by Berk Filcan
 * [Jupyter Notebook](https://github.com/berkfil/pols_203/blob/master/Notebooks/DS_4_notebook.ipynb)
 
+### 5th Discussion Session - 26.11.2020
+
+A refresher session before the midterm.
+
+* [RMarkdown - Blank](https://github.com/berkfil/pols_203/blob/master/RMarkdown/POLS_203_DS_5_Blank.Rmd)
+
 ***
 ***
