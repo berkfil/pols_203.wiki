@@ -42,7 +42,8 @@ Exercises on studied topics will be added.
 ***
 ## Data 🔢 
 
-Required data files will be added.
+* [Minimum Wage Data - CSV](https://github.com/berkfil/pols_203/blob/master/Data/minwage.csv)
+
 ***
 ## Extras ➕ 
 
