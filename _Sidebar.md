@@ -3,7 +3,7 @@
 # [📑 Index](https://github.com/berkfil/pols_203/wiki)
 
 ## [Discussion Sessions 💬](https://github.com/berkfil/pols_203/wiki/Discussion-Sessions-%F0%9F%92%AC)
-### [5th Discussion Session](https://github.com/berkfil/pols_203/wiki/Fifth-Discussion-Session)
+[5th Discussion Session](https://github.com/berkfil/pols_203/wiki/Fifth-Discussion-Session)
 
 ## Exercises 📝 
 
