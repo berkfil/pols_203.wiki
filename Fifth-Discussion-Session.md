@@ -16,6 +16,6 @@ The answers will be uploaded here.
 ***
 ## Data
 
-### Dataset minwage.csv for Question 1
+### Dataset "minwage.csv" for Question 1
 
-*  
+*  * [Minimum Wage Data - CSV](https://github.com/berkfil/pols_203/blob/master/Data/minwage.csv)
