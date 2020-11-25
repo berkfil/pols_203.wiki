@@ -2,7 +2,7 @@
 
 # 📑 Index
 
-## Discussion Sessions 💬 
+## [Discussion Sessions 💬](https://github.com/berkfil/pols_203/wiki/Discussion-Sessions-%F0%9F%92%AC) 
 
 ### 1st Discussion Session - 03.11.2020
 
@@ -40,7 +40,7 @@ A refresher session before the midterm.
 Exercises on studied topics will be added.
 
 ***
-## Data 🔢 
+## [Data 🔢](https://github.com/berkfil/pols_203/wiki/Data) 
 
 * [Minimum Wage Data - CSV](https://github.com/berkfil/pols_203/blob/master/Data/minwage.csv)
 
