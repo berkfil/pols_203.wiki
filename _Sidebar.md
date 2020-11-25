@@ -5,7 +5,7 @@
 ## [Discussion Sessions 💬](https://github.com/berkfil/pols_203/wiki/Discussion-Sessions-%F0%9F%92%AC)
 [5th Discussion Session](https://github.com/berkfil/pols_203/wiki/Fifth-Discussion-Session)
 
-## Exercises 📝 
+## [Exercises 📝](https://github.com/berkfil/pols_203/wiki/Exercises)
 
 ## [Data 🔢](https://github.com/berkfil/pols_203/wiki/Data-%F0%9F%94%A2) 
 
