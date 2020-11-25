@@ -6,7 +6,7 @@
 
 ## Exercises 📝 
 
-## Data 🔢 
+## [Data 🔢](https://github.com/berkfil/pols_203/wiki/Data-%F0%9F%94%A2) 
 
 ## Extras ➕ 
 
