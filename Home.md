@@ -40,7 +40,7 @@ A refresher session before the midterm.
 Exercises on studied topics will be added.
 
 ***
-## [Data 🔢](https://github.com/berkfil/pols_203/wiki/Data) 
+## [Data 🔢](https://github.com/berkfil/pols_203/wiki/Data-%F0%9F%94%A2) 
 
 * [Minimum Wage Data - CSV](https://github.com/berkfil/pols_203/blob/master/Data/minwage.csv)
 
