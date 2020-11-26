@@ -33,8 +33,9 @@ Probabilities, discrete and continuous random variables, normal distribution, Z-
 A refresher session before the midterm.
 
 * [RMarkdown - Blank](https://github.com/berkfil/pols_203/blob/master/RMarkdown/POLS_203_DS_5_Blank.Rmd)
-* [PDF File - Blank](https://github.com/berkfil/pols_203/blob/master/Statistics/POLS_203_DS5_Stats_Recap.pdf)
-
+* [RMarkdown - Full](https://github.com/berkfil/pols_203/blob/master/RMarkdown/POLS_203_DS_5_Solutions.Rmd)
+* [Statistics PDF - Blank](https://github.com/berkfil/pols_203/blob/master/Statistics/POLS_203_DS5_Stats_Recap.pdf)
+* [Statistics PDF - Full](https://github.com/berkfil/pols_203/blob/master/Statistics/POLS_203_DS5_Stats_Recap_Full.pdf)
 ***
 ## [Exercises 📝](https://github.com/berkfil/pols_203/wiki/Exercises) 
 
