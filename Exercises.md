@@ -1,1 +1,11 @@
-Exercises will be uploaded here.
+## Fifth Discussion Session
+These exercises were added for the fifth discussion session on November 26, 2020.
+
+### Exepcted value exercise
+This exercise helps you to calculate your expected value from playing the lottery.
+* [Lottery](https://github.com/berkfil/pols_203/blob/master/Exercises/Lottery.ipynb)
+
+
+### Plotting exercise
+This exercise focuses on Shevek the Physicist, a brave man who dedicated his life to finding and plotting the half-life of radium.
+* [Shevek the Physicist](https://github.com/berkfil/pols_203/blob/master/Exercises/Shevek%20Plot.ipynb)
