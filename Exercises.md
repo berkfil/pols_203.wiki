@@ -3,9 +3,9 @@ These exercises were added for the [fifth discussion session](https://github.com
 
 ### Exepcted value exercise
 This exercise helps you to calculate your expected value from playing the lottery.
-* [Lottery](https://github.com/berkfil/pols_203/blob/master/Exercises/Lottery.ipynb)
+* [Lottery - Blank](https://github.com/berkfil/pols_203/blob/master/Exercises/Lottery.ipynb)
 
 
 ### Plotting exercise
 This exercise focuses on Shevek the Physicist, a brave man who dedicated his life to finding and plotting the half-life of radium.
-* [Shevek the Physicist](https://github.com/berkfil/pols_203/blob/master/Exercises/Shevek%20Plot.ipynb)
+* [Shevek the Physicist  -Blank](https://github.com/berkfil/pols_203/blob/master/Exercises/Shevek%20Plot.ipynb)
