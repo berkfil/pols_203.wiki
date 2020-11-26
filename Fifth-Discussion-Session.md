@@ -9,7 +9,9 @@ Try to fill code blocks in this RMarkdown file according to instructions. This e
 * [RMarkdown - Blank](https://github.com/berkfil/pols_203/blob/master/RMarkdown/POLS_203_DS_5_Blank.Rmd)
 
 ### Statistics Questions
+This set of questions (13 questions) can be answered by filling the dedicated boxes provided with questions. 
 
+* [PDF File - Blank](https://github.com/berkfil/pols_203/blob/master/Statistics/POLS_203_DS5_Stats_Recap.pdf)
 ### Extras
 
 * Exepcted value exercise: [Lottery - Blank](https://github.com/berkfil/pols_203/blob/master/Exercises/Lottery.ipynb)
