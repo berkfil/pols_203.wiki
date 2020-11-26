@@ -1,5 +1,5 @@
 ## Fifth Discussion Session
-These exercises were added for the fifth discussion session on November 26, 2020.
+These exercises were added for the [fifth discussion session](https://github.com/berkfil/pols_203/wiki/Fifth-Discussion-Session) on November 26, 2020.
 
 ### Exepcted value exercise
 This exercise helps you to calculate your expected value from playing the lottery.
