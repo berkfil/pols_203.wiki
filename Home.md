@@ -38,10 +38,16 @@ A refresher session before the midterm.
 ***
 ## [Exercises 📝](https://github.com/berkfil/pols_203/wiki/Exercises) 
 
-* Exepcted value exercise: [Lottery - Blank](https://github.com/berkfil/pols_203/blob/master/Exercises/Lottery.ipynb)
+### Exepcted value exercise: 
 
-* Plotting exercise: [Shevek the Physicist - Blank](https://github.com/berkfil/pols_203/blob/master/Exercises/Shevek%20Plot.ipynb)
+* [Lottery - Blank](https://github.com/berkfil/pols_203/blob/master/Exercises/Lottery.ipynb)
 
+* [Lottery - Full](https://github.com/berkfil/pols_203/blob/master/Exercises/Lottery%20-%20Full.ipynb)
+
+### Plotting exercise: 
+* [Shevek the Physicist - Blank](https://github.com/berkfil/pols_203/blob/master/Exercises/Shevek%20Plot.ipynb)
+
+* [Shevek the Physicist - Full](https://github.com/berkfil/pols_203/blob/master/Exercises/Shevek%20Plot%20-%20Full.ipynb)
 ***
 ## [Data 🔢](https://github.com/berkfil/pols_203/wiki/Data-%F0%9F%94%A2) 
 
