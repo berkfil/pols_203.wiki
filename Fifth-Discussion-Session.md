@@ -13,12 +13,15 @@ This set of questions (13 questions) can be answered by filling the dedicated bo
 
 * [PDF File - Blank](https://github.com/berkfil/pols_203/blob/master/Statistics/POLS_203_DS5_Stats_Recap.pdf)
 ### Extras
+This exercise helps you to calculate your expected value from playing the lottery.
 
 * Exepcted value exercise: [Lottery - Blank](https://github.com/berkfil/pols_203/blob/master/Exercises/Lottery.ipynb)
-> This exercise helps you to calculate your expected value from playing the lottery.
+
+This exercise focuses on Shevek the Physicist, a brave man who dedicated his life to finding and plotting the half-life of radium.
 
 * Plotting exercise: [Shevek the Physicist - Blank](https://github.com/berkfil/pols_203/blob/master/Exercises/Shevek%20Plot.ipynb)
-> This exercise focuses on Shevek the Physicist, a brave man who dedicated his life to finding and plotting the half-life of radium.
+
+
 ***
 ## Answers
 * R Questions: [RMarkdown - Full](https://github.com/berkfil/pols_203/blob/master/RMarkdown/POLS_203_DS_5_Solutions.Rmd)
