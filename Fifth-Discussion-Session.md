@@ -21,9 +21,13 @@ This set of questions (13 questions) can be answered by filling the dedicated bo
 > This exercise focuses on Shevek the Physicist, a brave man who dedicated his life to finding and plotting the half-life of radium.
 ***
 ## Answers
+* R Questions: [RMarkdown - Full](https://github.com/berkfil/pols_203/blob/master/RMarkdown/POLS_203_DS_5_Solutions.Rmd)
 
-The answers will be uploaded here.
+* Statistics: [PDF File - Full](https://github.com/berkfil/pols_203/blob/master/Statistics/POLS_203_DS5_Stats_Recap_Full.pdf)
 
+* Exepcted value exercise: [Lottery - Full](https://github.com/berkfil/pols_203/blob/master/Exercises/Lottery%20-%20Full.ipynb)
+
+* Plotting exercise: [Shevek the Physicist - Full](https://github.com/berkfil/pols_203/blob/master/Exercises/Shevek%20Plot%20-%20Full.ipynb)
 ***
 ## Data
 
