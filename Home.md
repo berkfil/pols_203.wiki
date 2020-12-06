@@ -4,6 +4,12 @@
 
 ## [Discussion Sessions 💬](https://github.com/berkfil/pols_203/wiki/Discussion-Sessions-%F0%9F%92%AC) 
 
+### YouTube Channel
+
+You can watch the sessions on our [Youtube channel](https://www.youtube.com/channel/UCxPDD3ikAnAxSALiDGICECQ). Below is the link for discussion playlist.
+
+* [Discussion Playlist](https://www.youtube.com/watch?v=uQ8gbmDy5jI&list=PL7_BCgSZlCs2XY3w70os2EJVNGAs0U1_j)
+
 ### 1st Discussion Session - 03.11.2020
 
 We started with the logistics of the course and the basics of R. Given by Alp Ecevit.
