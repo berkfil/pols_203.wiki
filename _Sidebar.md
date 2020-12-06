@@ -3,6 +3,8 @@
 # [📑 Index](https://github.com/berkfil/pols_203/wiki)
 
 ## [Discussion Sessions 💬](https://github.com/berkfil/pols_203/wiki/Discussion-Sessions-%F0%9F%92%AC)
+[Discussions on YouTube](https://www.youtube.com/watch?v=uQ8gbmDy5jI&list=PL7_BCgSZlCs2XY3w70os2EJVNGAs0U1_j)
+
 [5th Discussion Session](https://github.com/berkfil/pols_203/wiki/Fifth-Discussion-Session)
 
 ## [Exercises 📝](https://github.com/berkfil/pols_203/wiki/Exercises)
