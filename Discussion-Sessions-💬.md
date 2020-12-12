@@ -29,9 +29,25 @@ Probabilities, discrete and continuous random variables, normal distribution, Z-
 
 ### [5th Discussion Session - 26.11.2020](https://github.com/berkfil/pols_203/wiki/Fifth-Discussion-Session)
 
-A refresher session before the midterm.
+A refresher session before the midterm. Given by Alp Ecevit and Berk Filcan.
 
 * [RMarkdown - Blank](https://github.com/berkfil/pols_203/blob/master/RMarkdown/POLS_203_DS_5_Blank.Rmd)
+* [RMarkdown - Full](https://github.com/berkfil/pols_203/blob/master/RMarkdown/POLS_203_DS_5_Solutions.Rmd)
+* [Statistics PDF - Blank](https://github.com/berkfil/pols_203/blob/master/Statistics/POLS_203_DS5_Stats_Recap.pdf)
+* [Statistics PDF - Full](https://github.com/berkfil/pols_203/blob/master/Statistics/POLS_203_DS5_Stats_Recap_Full.pdf)
+
+### 6th Discussion Session - 03.12.2020
+
+Confidence intervals, hypothesis testing. Given by Alp Ecevit.
+
+* [RMarkdown - Blank](https://github.com/berkfil/pols_203/blob/master/RMarkdown/POLS_203_DS_6_Blank.Rmd)
+* [RMarkdown - Full](https://github.com/berkfil/pols_203/blob/master/RMarkdown/POLS_203_DS_6_Solutions.Rmd)
+
+### 7th Discussion Session - 10.12.2020
+
+The second part of the midterm refresher, with normal and binomial distributions and other previous subjects. Given by Alp Ecevit.
+
+* [Statistics PDF](https://github.com/berkfil/pols_203/blob/master/Statistics/POLS_203_DS_7_Midterm_Recap.pdf)
 
 
 ***
