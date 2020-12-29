@@ -97,7 +97,7 @@ Try this if you have problems with downloaded RMarkdown and Jupyter files.
 
 These cheatsheets are obtained from RStudio's web page: [RStudio CheatSheets](https://rstudio.com/resources/cheatsheets/)
 
-* [Base R](https://github.com/berkfil/pols_203/blob/master/extras/cheatsheets/base-r.pdf): Useful basic functions in R
-* [Rmarkdown](https://github.com/berkfil/pols_203/blob/master/extras/cheatsheets/rmarkdown-cheatsheet-2.0.pdf): Useful information on RMarkdown format. Also, [this web site](https://www.stat.cmu.edu/~cshalizi/rmarkdown/) is a useful source for RMarkdown.
-* [ggplot2](https://github.com/berkfil/pols_203/blob/master/extras/cheatsheets/ggplot2-cheatsheet.pdf): ggplot2 is a widely used data visualization package. We will learn about it.
-* [RColors](https://github.com/berkfil/pols_203/blob/master/extras/cheatsheets/rcolor.png): This image shows various color names in R. For more information and the source of the image, take a look at the [color palette cheatsheet](https://github.com/berkfil/pols_203/blob/master/extras/cheatsheets/colorPaletteCheatsheet.pdf)
+* [Base R](https://github.com/berkfil/pols_203/blob/master/extras/cheatsheets/base-r.pdf): Useful basic functions in R. Source: [RStudio CheatSheets](https://rstudio.com/resources/cheatsheets/)
+* [Rmarkdown](https://github.com/berkfil/pols_203/blob/master/extras/cheatsheets/rmarkdown-cheatsheet-2.0.pdf): Useful information on RMarkdown format.Source: [RStudio CheatSheets](https://rstudio.com/resources/cheatsheets/). Also, [this web site](https://www.stat.cmu.edu/~cshalizi/rmarkdown/) is a useful source for RMarkdown. 
+* [ggplot2](https://github.com/berkfil/pols_203/blob/master/extras/cheatsheets/ggplot2-cheatsheet.pdf): ggplot2 is a widely used data visualization package. Source: [RStudio CheatSheets](https://rstudio.com/resources/cheatsheets/). 
+* [RColors](https://github.com/berkfil/pols_203/blob/master/extras/cheatsheets/rcolor.png): This image shows various color names in R. For more information and the source of the image, take a look at the [color palette cheatsheet](https://github.com/berkfil/pols_203/blob/master/extras/cheatsheets/colorPaletteCheatsheet.pdf). Source: [UCSB](https://www.nceas.ucsb.edu/sites/default/files/2020-04/colorPaletteCheatsheet.pdf).
