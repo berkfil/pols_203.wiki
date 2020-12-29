@@ -58,7 +58,7 @@ The second part of the midterm refresher, with normal and binomial distributions
 
 ### 8th Discussion Session - 29.12.2020
 
-The ggplot2 package and some RMarkdown tips. Given by Berk Filcan.
+The ggplot2 package and some RMarkdown tips (take a look at the RMarkdown cheatsheet below). Given by Berk Filcan.
 
 * [Jupyter Notebook - Blank](https://github.com/berkfil/pols_203/blob/master/Notebooks/DS_8_notebook_empty.ipynb)
 * [Jupyter Notebook - Complete](https://github.com/berkfil/pols_203/blob/master/Notebooks/DS_8_notebook_complete.ipynb)
@@ -98,5 +98,6 @@ Try this if you have problems with downloaded RMarkdown and Jupyter files.
 These cheatsheets are obtained from RStudio's web page: [RStudio CheatSheets](https://rstudio.com/resources/cheatsheets/)
 
 * [Base R](https://github.com/berkfil/pols_203/blob/master/extras/cheatsheets/base-r.pdf): Useful basic functions in R
-* [Rmarkdown](https://github.com/berkfil/pols_203/blob/master/extras/cheatsheets/rmarkdown-cheatsheet-2.0.pdf): Useful information on RMarkdown format
+* [Rmarkdown](https://github.com/berkfil/pols_203/blob/master/extras/cheatsheets/rmarkdown-cheatsheet-2.0.pdf): Useful information on RMarkdown format. Also, [this web site](https://www.stat.cmu.edu/~cshalizi/rmarkdown/) is a useful source for RMarkdown.
 * [ggplot2](https://github.com/berkfil/pols_203/blob/master/extras/cheatsheets/ggplot2-cheatsheet.pdf): ggplot2 is a widely used data visualization package. We will learn about it.
+* [RColors](https://github.com/berkfil/pols_203/blob/master/extras/cheatsheets/rcolor.png): This image shows various color names in R. For more information and the source of the image, take a look at the [color palette cheatsheet](https://github.com/berkfil/pols_203/blob/master/extras/cheatsheets/colorPaletteCheatsheet.pdf)
