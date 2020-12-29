@@ -60,8 +60,8 @@ The second part of the midterm refresher, with normal and binomial distributions
 
 The ggplot2 package and some RMarkdown tips. Given by Berk Filcan.
 
-* [Jupyter Notebook - Blank](https://github.com/berkfil/pols_203/blob/master/Notebooks/DS_8_empty.ipynb)
-* [Dataset]
+* [Jupyter Notebook - Blank](https://github.com/berkfil/pols_203/blob/master/Notebooks/DS_8_notebook_empty.ipynb)
+* [Dataset](https://github.com/berkfil/pols_203/blob/master/Data/hdi_district.csv)
 
 ***
 ## [Exercises 📝](https://github.com/berkfil/pols_203/wiki/Exercises) 
