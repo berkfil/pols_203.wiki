@@ -49,6 +49,12 @@ The second part of the midterm refresher, with normal and binomial distributions
 
 * [Statistics PDF](https://github.com/berkfil/pols_203/blob/master/Statistics/POLS_203_DS_7_Midterm_Recap.pdf)
 
+### 8th Discussion Session - 29.12.2020
 
+The ggplot2 package and some RMarkdown tips. Given by Berk Filcan.
+
+* [Jupyter Notebook - Blank](https://github.com/berkfil/pols_203/blob/master/Notebooks/DS_8_notebook_empty.ipynb)
+* [Jupyter Notebook - Complete](https://github.com/berkfil/pols_203/blob/master/Notebooks/DS_8_notebook_complete.ipynb)
+* [Dataset](https://github.com/berkfil/pols_203/blob/master/Data/hdi_district.csv)
 ***
 ***
