@@ -64,12 +64,11 @@ The ggplot2 package and some RMarkdown tips (take a look at the RMarkdown cheats
 * [Jupyter Notebook - Complete](https://github.com/berkfil/pols_203/blob/master/Notebooks/DS_8_notebook_complete.ipynb)
 * [Dataset](https://github.com/berkfil/pols_203/blob/master/Data/hdi_district.csv)
 
-### 8th Discussion Session - 29.12.2020
-
-The ggplot2 package and some RMarkdown tips (take a look at the RMarkdown cheatsheet below). Given by Berk Filcan.
+### 9th Discussion Session - 15.01.2021
+Regression and its visualization. Given by Berk Filcan.
 
 * [Jupyter Notebook - Blank](https://github.com/berkfil/pols_203/blob/master/Notebooks/DS_9_notebook_empty.ipynb)
-* [Jupyter Notebook - Complete]()
+* [Jupyter Notebook - Complete](https://github.com/berkfil/pols_203/blob/master/Notebooks/DS_9_notebook_full.ipynb)
 * [Dataset](https://github.com/berkfil/pols_203/blob/master/Data/hdi_district.csv)
 * [Dataset](https://github.com/berkfil/pols_203/blob/master/Data/College.csv)
 
